@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output (figures and processed data)
+output/
+
+# macOS system files
+.DS_Store
+
+# IDE / editor folders
+.vscode/
+.idea/
+
